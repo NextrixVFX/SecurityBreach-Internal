@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SecurityBreach-Internal.vcxproj" Id="7fe5c707-bec5-41bc-a26a-ea89a0980bb8" />
+</Solution>
